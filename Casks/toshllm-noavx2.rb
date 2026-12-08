@@ -1,6 +1,6 @@
 cask "toshllm-noavx2" do
-  version "0.88.2"
-  sha256 "43d1104ffd07e8931c860e94bc59234cdcd3dcaf8d15c7d6aa6db96b178341da"
+  version "0.89.0"
+  sha256 "0b4a4b94e154cb2fff52ac02d2982d2b2580cdfd3f405b9ee97406cc7750429a"
 
   url "https://github.com/engeldlgado/toshllm/releases/download/v#{version}/ToshLLM-v#{version}-noavx2.dmg"
   name "ToshLLM (no-AVX2)"

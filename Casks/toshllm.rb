@@ -1,6 +1,6 @@
 cask "toshllm" do
-  version "0.88.2"
-  sha256 "5013b647d9728d4f82cab915c08e2b6483d6aefed7f59ab8631e398aa4f6cfa0"
+  version "0.89.0"
+  sha256 "8201d30b1552ae7bba982c0ad76e53a4ab20df5623c5265a17d1ac5e77813258"
 
   url "https://github.com/engeldlgado/toshllm/releases/download/v#{version}/ToshLLM-v#{version}.dmg"
   name "ToshLLM"
